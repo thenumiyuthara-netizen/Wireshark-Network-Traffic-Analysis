@@ -1,44 +1,105 @@
 # Wireshark Network Traffic Analysis
 
 ## Project Overview
-This project focuses on capturing and analyzing different types of network traffic using Wireshark in a Kali Linux environment. It demonstrates practical knowledge of network protocols, packet analysis, and secure communication.
 
-## Objectives
-- Understand basic network communication.
-- Capture and analyze network packets.
-- Identify common network protocols.
-- Understand TCP connection establishment and termination.
+This project demonstrates practical network traffic analysis using Wireshark in a Kali Linux environment. It focuses on capturing, inspecting, and understanding different network protocols through real-time packet analysis.
+
+The project covers four practical areas: ICMP, DNS, TCP, and HTTPS/TLS traffic analysis.
+
+## Project Objectives
+
+- Understand how network protocols communicate.
+- Capture and analyze network packets using Wireshark.
+- Identify ICMP requests and responses.
 - Examine DNS queries and responses.
-- Explore encrypted HTTPS communication using TLS 1.3.
+- Understand TCP connection establishment and termination.
+- Observe TLS handshake communication and encrypted application data.
+- Develop practical network troubleshooting and traffic analysis skills.
 
 ## Tools and Technologies
-- Kali Linux
-- Wireshark 4.6.0
-- Ping
-- nslookup
-- curl
+
+- **Operating System:** Kali Linux
+- **Network Analysis Tool:** Wireshark 4.6.0
+- **Command-Line Tools:** Terminal, `ping`, `nslookup`, `curl`
+- **Network Interface:** eth0
 
 ## Practical Tasks
 
 ### 1. ICMP Traffic Analysis
-Captured and analyzed ICMP Echo Request and Echo Reply packets using the ping utility.
 
-**Key Learning:** Understanding basic network connectivity and ICMP communication.
+**Objective:** Analyze ICMP request and response packets.
+
+**Command used:**
+`ping -c 5 1.1.1.1`
+
+**Analysis:**
+- Captured ICMP Echo Request and Echo Reply packets.
+- Identified source and destination IP addresses.
+- Examined packet identifiers and sequence numbers.
+- Observed successful communication with 0% packet loss.
+
+**Screenshot:**
+
+![ICMP Traffic Analysis](screenshots/02-icmp-traffic-analysis.png)
+
+**Report:** [View ICMP Analysis](report/icmp-analysis.md)
 
 ### 2. DNS Traffic Analysis
-Captured DNS queries and responses using nslookup. Examined A and AAAA records for example.com.
 
-**Key Learning:** Understanding domain name resolution and DNS record types.
+**Objective:** Understand how DNS resolves domain names into IP addresses.
+
+**Command used:**
+`nslookup example.com 8.8.8.8`
+
+**Analysis:**
+- Captured DNS queries and responses.
+- Identified A and AAAA DNS records.
+- Examined DNS server communication.
+- Observed IPv4 and IPv6 address resolution.
+
+**Screenshot:**
+
+![DNS Traffic Analysis](screenshots/03-dns-traffic-analysis.png)
+
+**Report:** [View DNS Analysis](report/dns-analysis.md)
 
 ### 3. TCP Traffic Analysis
-Analyzed TCP communication, including the three-way handshake, HTTP GET request, server response, and connection termination.
 
-**Key Learning:** Understanding TCP flags and connection management.
+**Objective:** Understand TCP connection establishment, data transfer, and termination.
+
+**Command used:**
+`curl http://example.com`
+
+**Analysis:**
+- Identified the TCP three-way handshake (SYN, SYN-ACK, ACK).
+- Observed HTTP GET requests.
+- Identified the HTTP/1.1 200 OK response.
+- Examined FIN/ACK packets during connection termination.
+
+**Screenshot:**
+
+![TCP Traffic Analysis](screenshots/04-tcp-traffic-analysis.png)
+
+**Report:** [View TCP Analysis](report/tcp-analysis.md)
 
 ### 4. HTTPS/TLS Traffic Analysis
-Captured HTTPS traffic and examined the TLS 1.3 handshake, including Client Hello, Server Hello, and encrypted Application Data.
 
-**Key Learning:** Understanding secure communication and encrypted data transmission.
+**Objective:** Examine the TLS handshake and encrypted communication.
+
+**Command used:**
+`curl https://example.com`
+
+**Analysis:**
+- Identified the TLS Client Hello message.
+- Observed the Server Hello response.
+- Examined TLS Application Data packets.
+- Understood how TLS protects application data through encryption.
+
+**Screenshot:**
+
+![TLS Traffic Analysis](screenshots/05-tls-traffic-analysis.png)
+
+**Report:** [View TLS Analysis](report/tls-analysis.md)
 
 ## Project Structure
 
@@ -67,18 +128,19 @@ Wireshark-Network-Traffic-Analysis/
 ```
 
 ## Skills Demonstrated
+
 - Network Traffic Analysis
 - Packet Capture and Inspection
-- TCP/IP Fundamentals
-- DNS Analysis
-- ICMP Analysis
-- HTTP and HTTPS
-- TLS 1.3 Fundamentals
-- Kali Linux
-- Wireshark
+- Wireshark Display Filters
+- ICMP, DNS, TCP and TLS Protocol Analysis
+- Basic Network Troubleshooting
+- Technical Documentation and Reporting
+- Kali Linux Fundamentals
 
-## Conclusion
-This beginner-level practical project provided hands-on experience in capturing and analyzing network traffic using Wireshark. It strengthened my understanding of network protocols, packet communication, and secure data transmission.
+## Learning Outcomes
+
+Through this project, I gained hands-on experience in capturing and analyzing network traffic, identifying common network protocols, interpreting packet-level communication, and documenting technical findings.
 
 ## Disclaimer
-All traffic was generated for educational purposes in my own lab environment.
+
+This project was conducted in a controlled personal lab environment for educational and cybersecurity learning purposes.
