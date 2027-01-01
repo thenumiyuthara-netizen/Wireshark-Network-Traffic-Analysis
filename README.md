@@ -126,6 +126,11 @@ Wireshark-Network-Traffic-Analysis/
     ├── tcp-analysis.md
     └── tls-analysis.md
 ```
+## Security Insights
+
+- HTTP traffic is unencrypted, so requests and responses can be read in a packet capture.
+- TLS encrypts the application data, protecting its contents.
+- The server name (SNI) was still visible in the TLS Client Hello.
 
 ## Skills Demonstrated
 
