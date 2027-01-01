@@ -35,3 +35,6 @@ The captured traffic demonstrated how TLS protects data during HTTPS communicati
 
 ## 6. Conclusion
 This practical exercise helped demonstrate the TLS 1.3 handshake and encrypted data transmission. Wireshark was useful for identifying TLS packets and understanding the basic operation of secure HTTPS communication.
+
+## Screenshot
+![TLS capture](../screenshots/05-tls-traffic-analysis.png)

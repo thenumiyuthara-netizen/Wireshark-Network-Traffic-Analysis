@@ -31,3 +31,6 @@ The ICMP Echo Request sent from the Kali Linux machine to 1.1.1.1 was successful
 
 ## 6. Conclusion
 The packet capture demonstrated successful identification of ICMP request and response traffic using Wireshark. This exercise improved understanding of basic network communication and packet analysis.
+
+## Screenshot
+![ICMP capture](../screenshots/02-icmp-traffic-analysis.png)

@@ -41,3 +41,6 @@ A DNS query was sent from the Kali Linux machine to Google Public DNS to resolve
 
 ## 6. Conclusion
 This exercise demonstrated how DNS translates domain names into IP addresses. Wireshark helped identify DNS queries, responses, and record types.
+
+## Screenshot
+![DNS capture](../screenshots/03-dns-traffic-analysis.png)

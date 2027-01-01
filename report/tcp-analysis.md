@@ -29,3 +29,6 @@ The captured packets demonstrated TCP communication between the Kali Linux machi
 
 ## 6. Conclusion
 The analysis demonstrated how TCP establishes, maintains, and terminates a network connection. Wireshark helped identify TCP flags and HTTP communication.
+
+## Screenshot
+![TCP capture](../screenshots/04-tcp-traffic-analysis.png)
