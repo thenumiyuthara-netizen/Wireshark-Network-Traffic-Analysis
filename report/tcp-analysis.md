@@ -34,6 +34,18 @@ The captured traffic demonstrated the communication between the Kali Linux syste
 
 The following TCP activities were identified:
 
+| Packet No. | Description |
+|---|---|
+| 5 | SYN (client port 57934 to server port 80) |
+| 6 | SYN-ACK |
+| 7 | ACK |
+| 8 | HTTP GET / |
+| 12 | HTTP/1.1 200 OK |
+| 14, 16 | FIN-ACK from client and server |
+| 17 | Final ACK |
+
+This connection used IPv6.
+
 ### 4.1 TCP Three-Way Handshake
 
 The TCP connection was established through three steps:
